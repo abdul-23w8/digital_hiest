@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "775903870760",
+    "project_id": "digital-heist",
+    "storage_bucket": "digital-heist.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:775903870760:android:ef8fb7df4a22ae38c6da1d",
+        "android_client_info": {
+          "package_name": "com.example.digital_hiest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBx10YjxrH7CyidynbTPOHWMIq_i-u0XIc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
